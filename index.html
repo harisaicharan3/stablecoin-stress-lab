@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>StableScope</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Stablecoin Stress Lab</p>
+          <h1>Pressure-test stablecoins before the market does it for you.</h1>
+          <p class="hero-text">
+            Explore how reserve quality, redemption demand, liquidity shocks, and
+            confidence spirals can pull different stablecoin models off peg.
+          </p>
+        </div>
+        <div class="hero-card">
+          <div class="metric-label">Scenario Heat</div>
+          <div class="metric-value" id="scenarioHeat">Moderate</div>
+          <div class="metric-bar">
+            <div id="scenarioHeatBar"></div>
+          </div>
+          <p id="scenarioNarrative">
+            Balanced conditions. Most reserve-backed models stay stable.
+          </p>
+        </div>
+      </header>
+
+      <main>
+        <section class="controls">
+          <div class="panel-title-row">
+            <div>
+              <p class="section-kicker">Scenario Controls</p>
+              <h2>Stress inputs</h2>
+            </div>
+            <button id="resetButton" class="ghost-button">Reset</button>
+          </div>
+
+          <div class="slider-grid" id="sliderGrid"></div>
+        </section>
+
+        <section class="coins">
+          <div class="panel-title-row">
+            <div>
+              <p class="section-kicker">Stablecoin Models</p>
+              <h2>Depeg risk scoreboard</h2>
+            </div>
+            <div class="legend">
+              <span><i class="dot low"></i> resilient</span>
+              <span><i class="dot mid"></i> vulnerable</span>
+              <span><i class="dot high"></i> fragile</span>
+            </div>
+          </div>
+          <div id="coinGrid" class="coin-grid"></div>
+        </section>
+
+        <section class="insights">
+          <div class="panel-title-row">
+            <div>
+              <p class="section-kicker">Why It Matters</p>
+              <h2>System-level readout</h2>
+            </div>
+          </div>
+
+          <div class="insight-layout">
+            <article class="insight-card">
+              <h3>Most exposed right now</h3>
+              <p id="mostExposed"></p>
+            </article>
+            <article class="insight-card">
+              <h3>Most defensible structure</h3>
+              <p id="mostDefensible"></p>
+            </article>
+            <article class="insight-card wide">
+              <h3>Contagion path</h3>
+              <p id="contagionPath"></p>
+            </article>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>

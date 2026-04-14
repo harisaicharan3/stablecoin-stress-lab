@@ -1,0 +1,9 @@
+{
+  "name": "stablecoin-stress-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Interactive stablecoin depeg risk simulator.",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
